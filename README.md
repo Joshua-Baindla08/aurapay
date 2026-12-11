@@ -11,7 +11,7 @@ AuraPay uses your phone's **front (selfie) camera** to scan shopkeeper and merch
 If your rear camera is damaged or blurry, standard payment apps cannot scan QR codes easily. AuraPay turns your working **front camera** into a fast UPI QR scanner, paired with practical tools for everyday shop payments.
 
 <img src="Screenshots/home-page.jpg" alt="AuraPay Scanner Home Screen" width="320" />
-<!-- ![AuraPay Scanner Home Screen](Screenshots/home-page.jpg)--- -->
+
 
 ## ✨ Main Features
 
