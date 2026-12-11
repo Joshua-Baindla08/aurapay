@@ -59,9 +59,3 @@ Found a bug or have a suggestion? Reach out here:
 - **Instagram**: [@joshua__ll1](https://www.instagram.com/joshua__ll1/)
 - **Email**: [joshuabaindla@gmail.com](mailto:joshuabaindla@gmail.com)
 
-## logo testing
-
-- **Instagram**: [![Instagram](https://img.shields.io/badge/Instagram-@joshua__ll1-E4405F?style=flat-square&logo=instagram&logoColor=white)]
-
-
-(https://www.instagram.com/joshua__ll1/)
