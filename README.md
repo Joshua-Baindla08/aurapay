@@ -61,4 +61,7 @@ Found a bug or have a suggestion? Reach out here:
 
 ## logo testing
 
-- **Instagram**: [![Instagram](https://img.shields.io/badge/Instagram-@joshua__ll1-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/joshua__ll1/)
+- **Instagram**: [![Instagram](https://img.shields.io/badge/Instagram-@joshua__ll1-E4405F?style=flat-square&logo=instagram&logoColor=white)]
+
+
+(https://www.instagram.com/joshua__ll1/)
