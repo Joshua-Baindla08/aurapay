@@ -6,13 +6,13 @@ AuraPay uses your phone's **front (selfie) camera** to scan shopkeeper and merch
 
 ---
 
-## Why Use AuraPay?
+## 💡 Why Use AuraPay?
 
 If your rear camera is damaged or blurry, standard payment apps cannot scan QR codes easily. AuraPay turns your working **front camera** into a fast UPI QR scanner, paired with practical tools for everyday shop payments.
 
 ---
 
-## Main Features
+## ✨ Main Features
 
 - **Front-Camera QR Scanning**: Scans UPI QR codes using your front camera (with optional mirror mode and `1x–5x` zoom). You can also switch to the rear camera anytime, pick a QR image from your gallery, or enter a UPI ID manually.
 - **Smart Lighting / Torch**: Brightens the screen as a light when using the front camera in low light, or toggles your phone's flashlight when using the rear camera.
@@ -26,7 +26,7 @@ If your rear camera is damaged or blurry, standard payment apps cannot scan QR c
 
 ---
 
-## How to Install
+## 📥 How to Install
 
 1. Go to the **Releases** section on this GitHub repository and download the latest **AuraPay `.apk`** file (or download from the project page).
 2. Open the downloaded `.apk` file on your Android device (Android 7.0 or newer).
@@ -35,7 +35,7 @@ If your rear camera is damaged or blurry, standard payment apps cannot scan QR c
 
 ---
 
-## How to Use AuraPay at a Shop
+## 🛒 How to Use AuraPay at a Shop
 
 1. **Open AuraPay** — The front camera opens on the **Scanner** screen.
 2. **Check Network & Align QR** — Check the speed indicator at the top and hold the shopkeeper's QR code inside the scan frame (or pick a QR image from the gallery).
@@ -44,7 +44,7 @@ If your rear camera is damaged or blurry, standard payment apps cannot scan QR c
 
 ---
 
-## Privacy & Safety
+## 🔐 Privacy & Safety
 
 - **100% On-Device**: Scans, saved shops, and history stay locally on your phone.
 - **No Account Required**: No login, no cloud backend, and no tracking.
@@ -52,9 +52,13 @@ If your rear camera is damaged or blurry, standard payment apps cannot scan QR c
 
 ---
 
-## Support & Feedback
+## 💬 Support & Feedback
 
 Found a bug or have a suggestion? Reach out here:
 
 - **Instagram**: [@joshua__ll1](https://www.instagram.com/joshua__ll1/)
 - **Email**: [joshuabaindla@gmail.com](mailto:joshuabaindla@gmail.com)
+
+## logo testing
+
+- **Instagram**: [![Instagram](https://img.shields.io/badge/Instagram-@joshua__ll1-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/joshua__ll1/)
