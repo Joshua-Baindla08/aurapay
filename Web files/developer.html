@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer — AuraPay</title>
+  <link rel="icon" type="image/png" href="aurapay logo.png" />
+
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #162033;
+      --border: rgba(56, 189, 248, 0.22);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --pink: #f472b6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #111d36 0%, var(--bg) 58%);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 64px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(7, 11, 20, 0.9);
+      backdrop-filter: blur(10px);
+      /* border-bottom: 1px solid rgba(148, 163, 184, 0.16); */
+      background: linear-gradient(to right, rgb(0, 0, 0), rgb(31, 3, 82), rgb(60, 12, 122));
+
+    }
+
+    .nav-wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      /* gap: 12px; */
+    }
+
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: #eaec5d;
+      text-decoration: none;
+      font-size: 0.80rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+
+    
+    
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 28px 18px 0;
+    }
+
+    section {
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
+
+    .meta-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 6px;
+    }
+
+    .meta-list li {
+      background: var(--surface-2);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-size: 0.88rem;
+      color: #e2e8f0;
+    }
+
+    .info-list {
+      padding-left: 20px;
+      color: #cbd5e1;
+    }
+
+    .info-list li {
+      margin-bottom: 8px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .insta-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--pink);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .insta-link:hover {
+      text-decoration: underline;
+    }
+
+    .mail-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .mail-link:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      background: rgba(30, 41, 59, 0.9);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">AuraPay</a>
+      <nav aria-label="Primary Navigation">
+        <a href="/index.html#download">Download</a>
+        <a href="/index.html#features">Features</a>
+        <a class="active" href="developer.html">Developer</a>
+        <a href="index.html#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>About the Developer</h1>
+      <p>
+        Hi, I'm <strong>Joshua</strong>— a cybersecurity
+        student learning computer networking who builds practical tools to solve everyday problems.
+        Alongside studying security and networking, I use <strong>HTML</strong>,
+        <strong>Python</strong>, <strong>C</strong>, and other tools to automate routine tasks and
+        build what I actually need—which is how <strong>AuraPay</strong> came together.
+      </p>
+      
+    </section>
+
+    <section>
+      <h2>💡 Why I Built AuraPay</h2>
+      <p>
+        Standard payment apps rely almost entirely on the rear camera to scan QR codes. When a
+        phone's rear camera is cracked, blurry, or unresponsive, simple daily payments become
+        frustrating.
+      </p>
+      <img src="without aurapay.png" alt="damaged camera and blurry qr scan" style="width: 500px;margin-left: 50px;">
+      <p>
+          I built <strong>AuraPay</strong> to turn the front camera into a reliable QR scanner—complete
+          with mirror adjustment, zoom, screen lighting, live internet speed checks, and one-tap UPI
+          app switching—so payments stay fast and predictable.
+        </p>
+        <img src="aurapay studio.png" alt="damaged camera and blurry qr scan" style="width: 260px;margin-left: 200px;">
+    </section>
+
+    <section>
+      <h2>🔐 Privacy &amp; Security Approach</h2>
+      <ul class="info-list">
+        <li><strong>100% On-Device Processing:</strong> QR scanning, saved shops, scan history, and app lock stay locally on your phone with no external servers or user accounts.</li>
+        <li><strong>No Automatic Payments:</strong> AuraPay only reads QR details, copies the UPI ID, and launches your chosen UPI app—you always verify the payee and enter your PIN inside your payment app.</li>
+        <li><strong>Local Media Storage:</strong> Saved QR cards and optional intruder captures are stored directly in <code>Pictures/AuraPay</code> on your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🔗 Links &amp; Contact</h2>
+      <p>
+        Explore releases, follow updates, or reach out directly with bug reports :
+      </p>
+      <div class="contact-row">
+        <a
+          class="insta-link"
+          href="https://www.instagram.com/joshua__ll1/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram @joshua__ll1"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>@joshua__ll1</span>
+        </a>
+
+        <a
+          class="mail-link"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=joshuabaindla@gmail.com&authuser=0"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          📧 joshuabaindla@gmail.com
+        </a>
+
+        <a
+          class="mail-link"
+          href="https://github.com/Joshua-Baindla08/aurapay"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          🌐 GitHub Repository
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
